@@ -30,6 +30,10 @@
 - 原神官方祈願概率公示（2026-12-10 查詢，2026-12-14 截圖存於成果包 `docs/evidence/`）：https://ys.mihoyo.com/main/news/public （內容在 https://webstatic.mihoyo.com/hk4e/event/official-gacha-probability/index.html?lang=zh-cn ）
 - 原神 5.0 更新（明光 55%、命定值 2→1）：https://news.17173.com/content/08172024/005422482.shtml
 - 捕獲明光 5.4 說明：https://automaton-media.com/articles/newsjp/genshin-20250212-328100/
+- 捕獲明光連續歪 2 次時 75%（社群，B）：https://news.17173.com/z/ys/content/05172025/104007773.shtml
+- 角色池第 74 抽起每抽 +6%（社群，B）：https://www.bilibili.com/opus/762029491750961161
+- 武器池第 63 抽起機率上升（社群，B）：https://www.bilibili.com/opus/495581875261531723
+- 武器池第 63 抽起每抽約 +6～7 個百分點（社群，B）：https://buffget.com/zh-TW/news/genshin-weapon-banner-math-epitomized-path-and-pity-guide-2026
 - FGO 加入天井：https://automaton-media.com/articles/newsjp/20220101-187652/ ；https://www.siliconera.com/fate-grand-order-implements-a-pity-system-in-gacha ；https://www.4gamers.com.tw/news/detail/51463/fgo-gacha-new-system
 - 碧藍幻想天井、公主連結 200 抽：https://zh.moegirl.org.cn/%E4%BA%95 ；https://www.toy-people.com/?p=64797
 - 碧藍幻想階梯式抽卡：https://kamigame.jp/%E3%82%B0%E3%83%A9%E3%83%96%E3%83%AB/%E3%82%AC%E3%83%81%E3%83%A3%E9%96%A2%E9%80%A3/%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E6%96%B0%E7%B1%B3%E9%A8%8E%E7%A9%BA%E5%A3%AB%E3%83%95%E3%82%A7%E3%82%B9.html
