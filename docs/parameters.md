@@ -20,14 +20,14 @@
 
 | 項目 | 數值 | 可信度 | 狀態 |
 | --- | --- | --- | --- |
-| 角色池五星基礎機率、綜合機率、硬保底 | 0.6%、1.6%、90 抽 | A | 待以遊戲內詳情頁截圖確認 |
+| 角色池五星基礎機率、綜合機率、硬保底 | 0.6%、1.6%、90 抽 | A | 已核對官網祈願概率公示（2026-12-14 截圖） |
 | 角色池軟保底 | 第 74 抽起每抽 +6% | B | 官方未公開；本模型平均 62.3 抽，與綜合機率 1.6% 相符 |
-| 50/50 | 歪了則下一個五星必為 UP | A | 待截圖 |
+| 大小保底（原稱 50/50） | 出五星時 50% 為 UP；歪了則下一個五星必為 UP | A | 已核對官網祈願概率公示（2026-12-14 截圖） |
 | 捕獲明光 | 基礎觸發 0.018%；綜合不歪率 55%；連續三次歪後下次必定觸發。模型：連續歪 0、1、2、3 次時不歪 50%、50%、75%、100%，跨角色延續，從 0 開始 | A（官方祈願概率公示）；75% 為 B | 75% 使長期不歪率 55.2%；長期每個 UP 平均 90.25 抽 vs 官方 90.66 |
-| 武器池 | 0.7%、第 63 抽起每抽 +7%、80 抽必得；75% 為兩把 UP 之一，指定武器 37.5%，未中則下一把必中（命定值上限 1 點） | B | 命定值上限 5.0 起由 2 降為 1（官方更新說明，17173 報導） |
+| 武器池 | 0.7%、綜合 1.85%、80 抽必得；75% 為兩把 UP 之一，否則下一把必為 UP；定軌後命定值滿值必得定軌武器（指定武器 37.5%）；第 63 抽起每抽 +7% | 規則 A；機率上升方式 B | 規則已核對官網公示（2026-12-14 截圖）；公示只寫「滿值」，上限 1 點依 5.0 更新說明（17173 報導） |
 
 ## 來源連結
-- 原神官方祈願概率公示（2026-12-10 查詢）：https://ys.mihoyo.com/main/news/public （內容在 https://webstatic.mihoyo.com/hk4e/event/official-gacha-probability/index.html?lang=zh-cn ）
+- 原神官方祈願概率公示（2026-12-10 查詢，2026-12-14 截圖存於成果包 `docs/evidence/`）：https://ys.mihoyo.com/main/news/public （內容在 https://webstatic.mihoyo.com/hk4e/event/official-gacha-probability/index.html?lang=zh-cn ）
 - 原神 5.0 更新（明光 55%、命定值 2→1）：https://news.17173.com/content/08172024/005422482.shtml
 - 捕獲明光 5.4 說明：https://automaton-media.com/articles/newsjp/genshin-20250212-328100/
 - FGO 加入天井：https://automaton-media.com/articles/newsjp/20220101-187652/ ；https://www.siliconera.com/fate-grand-order-implements-a-pity-system-in-gacha ；https://www.4gamers.com.tw/news/detail/51463/fgo-gacha-new-system
