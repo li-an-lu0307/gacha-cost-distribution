@@ -1,0 +1,17 @@
+{
+  "name": "D1_featured_5050",
+  "type": "featured_5050",
+  "params": {
+    "base": "soft_pity",
+    "p": 0.006,
+    "pity": 90,
+    "soft_start": 74,
+    "soft_step": 0.06,
+    "featured_rate": 0.5
+  },
+  "source": "B：50/50 規則見各遊戲詳情頁；軟保底為社群估計",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}

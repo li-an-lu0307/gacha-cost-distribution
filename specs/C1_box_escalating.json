@@ -1,0 +1,14 @@
+{
+  "name": "C1_box_escalating",
+  "type": "box_escalating",
+  "params": {
+    "box_size": 100,
+    "targets_in_box": 1,
+    "cost_seq": "linear: 第 k 抽相對成本 = 1 + 0.02*(k-1)"
+  },
+  "source": "假設（研究用參數，比較時再校準平均）",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}

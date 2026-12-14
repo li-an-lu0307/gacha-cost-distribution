@@ -1,0 +1,17 @@
+{
+  "name": "soft_pity_5050_C0",
+  "type": "featured_5050",
+  "params": {
+    "base": "soft_pity",
+    "p": 0.006,
+    "pity": 90,
+    "soft_start": 74,
+    "soft_step": 0.06,
+    "featured_rate": 0.5
+  },
+  "n_sim": 100000,
+  "seed": 1151,
+  "source": "假設（社群常見的軟保底估計，非官方）",
+  "target_char": 1,
+  "target_weapon": 0
+}

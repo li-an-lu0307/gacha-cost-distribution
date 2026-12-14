@@ -1,0 +1,15 @@
+{
+  "name": "B1_soft_pity",
+  "type": "soft_pity",
+  "params": {
+    "p": 0.006,
+    "pity": 90,
+    "soft_start": 74,
+    "soft_step": 0.06
+  },
+  "source": "B：社群常見軟保底估計（非官方）",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}

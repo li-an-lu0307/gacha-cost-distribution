@@ -1,0 +1,12 @@
+{
+  "name": "pure_random_low_p",
+  "type": "geometric",
+  "params": {
+    "p": 0.001
+  },
+  "n_sim": 100000,
+  "seed": 1151,
+  "source": "假設（邊界測試：極低機率、無保底）",
+  "target_char": 1,
+  "target_weapon": 0
+}

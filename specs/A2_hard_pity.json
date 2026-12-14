@@ -1,0 +1,13 @@
+{
+  "name": "A2_hard_pity",
+  "type": "hard_pity",
+  "params": {
+    "p": 0.006,
+    "pity": 90
+  },
+  "source": "B/C：基礎 0.6%、90 抽硬保底（原神公示量級），無軟保底為研究假設",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}

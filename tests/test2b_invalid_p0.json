@@ -1,0 +1,12 @@
+{
+  "name": "invalid_p_zero",
+  "type": "geometric",
+  "params": {
+    "p": 0
+  },
+  "n_sim": 100000,
+  "seed": 1151,
+  "source": "假設（異常測試：p = 0 且無保底，skill 應拒絕執行）",
+  "target_char": 1,
+  "target_weapon": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "A1_geometric",
+  "type": "geometric",
+  "params": {
+    "p": 0.016
+  },
+  "source": "假設（研究用參數，比較時再校準平均）；p 取原神公示綜合機率 1.6% 的量級",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}

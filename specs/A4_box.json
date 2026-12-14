@@ -1,0 +1,13 @@
+{
+  "name": "A4_box",
+  "type": "box",
+  "params": {
+    "box_size": 100,
+    "targets_in_box": 1
+  },
+  "source": "假設（研究用參數，比較時再校準平均）",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}
