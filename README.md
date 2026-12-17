@@ -48,6 +48,16 @@ Rscript -e "install.packages(c('jsonlite','ggplot2'), repos='https://cloud.r-pro
 
 驗證時使用的版本：Python 3.13、numpy 2.5、pandas 3.0、scipy 1.18、matplotlib 3.11；R 4.3.3、jsonlite 1.8.8、ggplot2 3.4.4。
 
+### 常見問題（Windows）
+- **「無法辨識 'Rscript' 詞彙」**：R 安裝程式不會自動加入 PATH。到「編輯系統環境變數」→「環境變數」→ 使用者變數 `Path` →「新增」R 的 `bin` 資料夾，關掉並重開終端機。只想在目前視窗生效，可執行：
+  ```powershell
+  $env:Path += ";" + (Get-ChildItem "C:\Program Files\R\*\bin" | Select-Object -Last 1).FullName
+  ```
+- **「there is no package called 'jsonlite'」**：套件沒裝成功，通常是 `C:\Program Files` 沒有寫入權限。改裝到個人套件資料夾：
+  ```powershell
+  Rscript -e "dir.create(Sys.getenv('R_LIBS_USER'), recursive=TRUE, showWarnings=FALSE); install.packages(c('jsonlite','ggplot2'), lib=Sys.getenv('R_LIBS_USER'), repos='https://cloud.r-project.org')"
+  ```
+
 ### 4. 全部重跑
 Windows PowerShell：
 
