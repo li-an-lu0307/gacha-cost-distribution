@@ -17,6 +17,6 @@
 | Define | docs/parameters.md、官網截圖（docs/evidence/） |
 | Plan | docs/outline.md |
 | Review | docs/error_log.md |
-| Code | python/、R/ |
+| Code | python/、R/、docs/vibe_coding.md（修改前後差異） |
 | Test | output/validation.md、output/compare_r_python.csv |
 | Reflect | 個人反思（私密繳交） |
