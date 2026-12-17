@@ -2,6 +2,24 @@
 
 115-1 程式設計與統計軟體 期末專題（政大統計）
 
+## 快速開始（Windows，4 步）
+
+> 第一次跑請照這裡做；每一步的細節與常見錯誤見下方「執行步驟」。
+
+1. **安裝** Python 3（安裝時勾選「Add python.exe to PATH」）與 R 4.2 以上。
+2. **進入資料夾**：在檔案總管打開解壓後的 `gacha-cost-distribution-main` 資料夾（看得到 `README.md` 的那一層），在空白處按右鍵選「在終端機中開啟」。這樣就已經在正確的資料夾，不必另外打 `cd`。
+3. **安裝套件**：在終端機依序貼上兩行，按 Enter：
+   ```powershell
+   python -m pip install -r requirements.txt
+   Rscript -e "dir.create(Sys.getenv('R_LIBS_USER'), recursive=TRUE, showWarnings=FALSE); install.packages(c('jsonlite','ggplot2'), lib=Sys.getenv('R_LIBS_USER'), repos='https://cloud.r-project.org')"
+   ```
+   第一行裝 Python 套件，第二行裝 R 套件。出現「無法辨識 'Rscript'」請看下方「常見問題」。
+4. **全部重跑**：
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File run_all.ps1
+   ```
+   跑完打開 `output\validation.md`，12 個情境都是 PASS 就成功了。
+
 ## 問題
 在平均成本相同的條件下，不同獎池機制（純機率、硬保底、點數兌換、箱池、軟保底、成本遞增箱池、大小保底）如何改變取得目標所需抽數的分布形狀，特別是變異與尾端風險？成本一律以抽數計。
 
@@ -25,7 +43,7 @@
 git clone https://github.com/li-an-lu0307/gacha-cost-distribution.git
 ```
 
-之後所有指令都要在 repo 根目錄（看得到 `README.md` 的那一層）執行：
+之後所有指令都要在 repo 根目錄（看得到 `README.md` 的那一層）執行。`cd` 是「切換資料夾」的指令，後面接資料夾名稱或完整路徑，例如 `cd C:\Users\你的名字\Desktop\gacha-cost-distribution-main`：
 
 ```bash
 cd gacha-cost-distribution
@@ -43,8 +61,10 @@ python -m pip install -r requirements.txt
 R（jsonlite、ggplot2）：
 
 ```bash
-Rscript -e "install.packages(c('jsonlite','ggplot2'), repos='https://cloud.r-project.org')"
+Rscript -e "dir.create(Sys.getenv('R_LIBS_USER'), recursive=TRUE, showWarnings=FALSE); install.packages(c('jsonlite','ggplot2'), lib=Sys.getenv('R_LIBS_USER'), repos='https://cloud.r-project.org')"
 ```
+
+（裝到個人套件資料夾，避免 Windows 的 `C:\Program Files` 沒有寫入權限而失敗。）
 
 驗證時使用的版本：Python 3.13、numpy 2.5、pandas 3.0、scipy 1.18、matplotlib 3.11；R 4.3.3、jsonlite 1.8.8、ggplot2 3.4.4。
 
