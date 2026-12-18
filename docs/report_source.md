@@ -99,7 +99,7 @@ P(X = n) = h(n) × ∏~k<n~ (1 − h(k))
 
 # 四、系統流程
 
-分析流程為：參數設定 → Python 精確解 → Python 模擬 → 精確解與模擬比對 → R 獨立計算與比對 → 表格與圖。全部步驟可由 run_all 腳本一次重跑；R 只需 jsonlite 與 ggplot2 兩個套件（驗證環境：R 4.3.3、jsonlite 1.8.8、ggplot2 3.4.4），Python 套件列於 requirements.txt，亂數種子固定為 1151。程式、參數檔與輸出都放在 GitHub repo，交件版本標記為 final-v1.0（commit SHA：【待填】）。
+分析流程為：參數設定 → Python 精確解 → Python 模擬 → 精確解與模擬比對 → R 獨立計算與比對 → 表格與圖。全部步驟可由 run_all 腳本一次重跑；R 只需 jsonlite 與 ggplot2 兩個套件（驗證環境：R 4.3.3、jsonlite 1.8.8、ggplot2 3.4.4），Python 套件列於 requirements.txt，亂數種子固定為 1151。程式、參數檔與輸出都放在 GitHub repo（https://github.com/li-an-lu0307/gacha-cost-distribution），交件版本為 GitHub Releases 中的 final-v1.2 標籤（commit SHA 見 Releases 頁面與成果網站；本檔存於 repo 內，無法寫入自身所在版本的 SHA）。
 
 # 五、結果
 
@@ -240,12 +240,13 @@ P(X = n) = h(n) × ∏~k<n~ (1 − h(k))
 
 ## 6.4 錯誤修正案例
 
-開發過程記錄了四個真實錯誤：
+開發過程記錄了五個真實錯誤：
 
 - **E01 摺積索引錯位**：大小保底平均被算成 92.946，不符理論值 62.297 × 1.5 = 93.446；原因是 pmf 以索引 0 代表第 1 抽，摺積後少算 1 抽。修正為「索引 = 抽數」，並把「大小保底 = 1.5 倍」列為必做檢查。
 - **E02 模擬器保底未生效**：純機率加硬保底的模擬平均 113 抽、精確解 62.3 抽（z = +143）；模擬器對該類型提早回傳固定機率，跳過保底判斷。由精確解與模擬的獨立比對抓到。
 - **E03 目標定義錯誤**：AI 一度把「0+1」誤解為一隻角色，實際是 0 命角色加 1 把專武，已改為兩池分別計算後相加。
 - **E04 語系造成亂碼**：在全新環境以非 UTF-8 語系執行 R，中文情境名稱被破壞，R 與 Python 的比對全部對不上；改為固定 UTF-8 語系後 12 個情境全部一致。
+- **E05 圖表橫軸比例錯誤**：簡報的分位數圖把不等距的機率點畫成等距，由本人檢查時發現，改為數值軸後重新核對數值。
 
 
 # 七、限制與反思
@@ -260,26 +261,27 @@ P(X = n) = h(n) × ∏~k<n~ (1 − h(k))
 
 # 八、分工
 
-本組為一人組，統計設計、R 與 Python 程式、參數查證、報告、簡報、網站與影片皆由呂力安完成。交叉檢查依期末指引以自我檢核補足：Python 精確解與獨立模擬器互相比對（3 個標準誤）、R 獨立實作與 Python 比對、參數與官方祈願概率公示核對，並由外部同學（【姓名待填】）照 README 在全新資料夾重跑與試閱。
+本組為一人組，統計設計、R 與 Python 程式、參數查證、報告、簡報、網站與影片皆由呂力安完成。交叉檢查依期末指引以自我檢核補足：Python 精確解與獨立模擬器互相比對（3 個標準誤）、R 獨立實作與 Python 比對、參數與官方祈願概率公示核對，並由外部同學王柏勳照 README 從 GitHub 下載至全新資料夾重跑，12 個情境與全部表格皆與原結果一致；他回饋的安裝步驟不清楚之處已改進 README。
 
 # 參考資料
 
-1. 米哈遊（2026）。《原神》祈願概率公示（角色活動、武器活動，「華黍由儀」「神鑄賦形」期）。https://ys.mihoyo.com/main/news/public（查詢日期 2026-12-10）
-2. Buffget（2026）。《原神》集錄祈願指南：命定值詳解。https://buffget.com/zh-CN/news/genshin-impact-chronicled-wish-guide-2026-fate-points（社群資料）
-3. HoYoLAB 心情雜談（2024）。聊聊原神 5.0 納塔版本的福利。https://www.hoyolab.com/article/32246672（社群資料）
-4. 17173（2024）。《原神》5.0 大優化（捕獲明光綜合不歪率 55%、命定值上限由 2 降為 1）。https://news.17173.com/content/08172024/005422482.shtml
-5. AUTOMATON（2025）。『原神』ガチャの「掴みし明光」は、第2の天井だった。https://automaton-media.com/articles/newsjp/genshin-20250212-328100/
-6. AUTOMATON（2022）。『Fate/Grand Order』でついに"天井"が導入される。https://automaton-media.com/articles/newsjp/20220101-187652/
-7. 萌娘百科。井。https://zh.moegirl.org.cn/%E4%BA%95（碧藍幻想天井、公主連結 200 抽）
-8. 神ゲー攻略。グラブル ステップアップ新米騎空士フェス。https://kamigame.jp/グラブル/ガチャ関連/ステップアップ新米騎空士フェス.html
-9. 玩具人（toy-people.com）。一番賞玩法介紹。https://www.toy-people.com/?p=60341
-10. 明日方舟官方公告（2023）。部分尋訪規則調整說明（bilibili 轉載）。https://www.bilibili.com/read/cv22596510
-11. Ross, S. M. (2014). *Introduction to Probability Models* (11th ed.). Academic Press.（幾何分布、中央極限定理）
-12. 吳漢銘（2026）。115-1 程式設計與統計軟體期末專題指引 v1.1。
+1. 米哈遊（2026）。《原神》祈願概率公示（角色活動、武器活動，「華黍由儀」「神鑄賦形」期）。https://ys.mihoyo.com/main/news/public（查詢日期 2026-12-10，截圖 2026-12-14）
+2. 17173（2024）。《原神》5.0 大優化（捕獲明光綜合不歪率 55%、命定值上限由 2 降為 1）。https://news.17173.com/content/08172024/005422482.shtml
+3. 17173（2025）。原神捕獲明光觸發方法（連續歪 2 次後下次 75% 不歪、連續歪 3 次後必定觸發）。https://news.17173.com/z/ys/content/05172025/104007773.shtml（社群資料）
+4. bilibili 專欄（無日期）。[原神科普] 一篇關於《原神》抽卡概率／期望計算的正經介紹（上）（角色池第 74 抽起每抽 +6%）。https://www.bilibili.com/opus/762029491750961161（社群資料，查詢日期 2026-12-14）
+5. bilibili 專欄（無日期）。原神抽卡機制研究（三）——武器池抽取機制（武器池第 63 抽起機率上升）。https://www.bilibili.com/opus/495581875261531723（社群資料，查詢日期 2026-12-14）
+6. Buffget（2026）。《原神》武器祈願機制解析：定軌與保底機制指南（第 63 抽起每抽約 +6～7 個百分點）。https://buffget.com/zh-TW/news/genshin-weapon-banner-math-epitomized-path-and-pity-guide-2026（社群資料）
+7. AUTOMATON（2022）。『Fate/Grand Order』でついに"天井"が導入される。https://automaton-media.com/articles/newsjp/20220101-187652/
+8. 萌娘百科。井。https://zh.moegirl.org.cn/%E4%BA%95（碧藍幻想的天井制度）
+9. 神ゲー攻略。グラブル ステップアップ新米騎空士フェス。https://kamigame.jp/グラブル/ガチャ関連/ステップアップ新米騎空士フェス.html
+10. 玩具人（toy-people.com）。一番賞玩法介紹。https://www.toy-people.com/?p=60341
+11. 明日方舟官方公告（2023）。部分尋訪規則調整說明（bilibili 轉載；連續 50 次未獲得 6 星後每次 +2%）。https://www.bilibili.com/read/cv22596510
+12. Ross, S. M. (2014). *Introduction to Probability Models* (11th ed.). Academic Press.（幾何分布、中央極限定理）
+13. 吳漢銘（2026）。115-1 程式設計與統計軟體期末專題指引 v1.1。
 
 # 附錄
 
-**附錄 A　參數規格與程式**：見 GitHub repo 的 specs/、python/、R/ 與 output/。
+**附錄 A　參數規格與程式**：見 GitHub repo（https://github.com/li-an-lu0307/gacha-cost-distribution）的 specs/、python/、R/ 與 output/。
 
 **附錄 B　AI 使用揭露表**：見 docs/ai_disclosure.md。
 
