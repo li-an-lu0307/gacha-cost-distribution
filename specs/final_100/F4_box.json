@@ -1,0 +1,13 @@
+{
+  "name": "F4_box",
+  "type": "box",
+  "params": {
+    "box_size": 199,
+    "targets_in_box": 1
+  },
+  "source": "C：研究假設，平均校準為 100 抽（output/params_used.json，由 python/run_analysis.py 產生）",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}

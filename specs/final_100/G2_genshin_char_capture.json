@@ -1,0 +1,24 @@
+{
+  "name": "G2_genshin_char_capture",
+  "type": "featured_5050",
+  "params": {
+    "base": "soft_pity",
+    "p": 0.006,
+    "pity": 90,
+    "soft_start": 74,
+    "soft_step": 0.06,
+    "featured_rate": 0.5,
+    "capture_win_by_losses": [
+      0.5,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "note": "capture_win_by_losses 為捕獲明光規則（依連續歪 0～3 次的不歪機率），由 python/gacha_exact.featured_capture() 計算；skill 的 featured_5050 不含此規則"
+  },
+  "source": "A：0.6%、90 抽、50%、連歪 3 次必觸發（原神官網祈願概率公示，2026-12-14 截圖）；B：第 74 抽起 +6%、連歪 2 次 75%（社群估計）",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}

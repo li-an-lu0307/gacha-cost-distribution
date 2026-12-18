@@ -1,0 +1,17 @@
+{
+  "name": "F7_featured",
+  "type": "featured_5050",
+  "params": {
+    "base": "soft_pity",
+    "p": 0.005159319203952007,
+    "pity": 155,
+    "soft_start": 136,
+    "soft_step": 0.05,
+    "featured_rate": 0.5
+  },
+  "source": "C：研究假設，平均校準為 100 抽（output/params_used.json，由 python/run_analysis.py 產生）",
+  "n_sim": 100000,
+  "seed": 1151,
+  "target_char": 1,
+  "target_weapon": 0
+}
